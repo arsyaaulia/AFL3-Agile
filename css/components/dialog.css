@@ -1,0 +1,53 @@
+/* ==========================================================================
+   dialog.css — overlay & dialog "Favorite Menu"
+   ========================================================================== */
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  background: rgb(15 23 42 / 0.45);
+}
+
+.favorite-dialog {
+  position: fixed;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 51;
+  width: min(560px, calc(100vw - 24px));
+  max-width: 610px;
+  padding: 0;
+  overflow: hidden;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 20px 50px rgb(0 0 0 / 0.25);
+}
+
+.favorite-dialog-heading {
+  margin-bottom: 20px;
+  background: var(--panel-gradient);
+  color: var(--primary-foreground);
+}
+.favorite-dialog-heading svg { color: var(--primary-foreground); }
+
+.dialog-search {
+  width: 100%;
+  height: 43px;
+  padding: 0 14px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  outline-offset: 2px;
+}
+
+#fav-add { color: inherit; }
+
+.fav-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid #e5e7eb;
+}
+.fav-row a { flex: 1; min-width: 0; color: inherit; text-decoration: none; }

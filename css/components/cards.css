@@ -1,0 +1,27 @@
+/* ==========================================================================
+   cards.css — pembungkus section & heading panel
+   ========================================================================== */
+
+.section-shell {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  box-shadow: 0 1px 4px var(--foreground);
+  overflow: hidden;
+  @supports (color: color-mix(in lab, red, red)) {
+    box-shadow: 0 1px 4px color-mix(in oklab, var(--foreground) 20%, transparent);
+  }
+}
+
+.section-heading {
+  min-height: 46px;
+  padding: 12px 15px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  background: var(--panel-blue);
+  color: var(--primary-foreground);
+  font-size: 13px;
+  font-weight: 600;
+}

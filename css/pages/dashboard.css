@@ -1,0 +1,126 @@
+/* ==========================================================================
+   pages/dashboard.css — halaman Dashboard
+   ========================================================================== */
+
+/* Jarak atas khusus dashboard (di mobile memakai padding .portal-content) */
+@media (min-width: 768px) {
+  .dashboard-content { padding-top: 40px; }
+}
+
+/* ---- Kartu statistik ----------------------------------------------------- */
+.stat-card {
+  position: relative;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  box-shadow: var(--shadow-card);
+}
+.stat-card.tinted { color: var(--primary-foreground); border: 0; }
+
+.dashboard-stats {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr)) minmax(0, 3fr) minmax(0, 3fr);
+  gap: 14px;
+}
+.dashboard-stats > .stat-card:nth-child(-n+3) { grid-column: span 2; }
+.dashboard-stats > .stat-card:nth-child(4),
+.dashboard-stats > .stat-card:nth-child(5) { grid-column: span 1; }
+.dashboard-stats > .unpaid-stat,
+.dashboard-stats > .upcoming-stat { grid-column: span 3; }
+.dashboard-stats > .points,
+.dashboard-stats > .approval { grid-column: span 1; }
+
+.dashboard-stats .stat-card { min-height: 105px; padding: 16px; }
+
+.compact-stat { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.compact-stat strong { font-size: 16px; }
+
+.stat-label { margin-top: 3px; font-size: 12px; font-weight: 600; }
+.study-label   { color: var(--study); }
+.survey-label  { color: var(--success); }
+.library-label { color: var(--library); }
+.bill-label    { color: var(--bill); }
+
+.stat-symbol {
+  width: 32px;
+  height: 36px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 4px;
+  color: var(--primary-foreground);
+}
+.stat-symbol svg { width: 21px; }
+.study-symbol   { background: var(--study); }
+.survey-symbol  { background: var(--success); }
+.library-symbol { background: var(--library); }
+.bill-symbol    { background: var(--bill); }
+
+.dashboard-stats .tinted p { font-size: 13px; font-weight: 600; }
+.dashboard-stats .tinted strong { display: block; margin-top: 18px; font-size: 18px; }
+.dashboard-stats .gpa      { background: var(--gpa-gradient); }
+.dashboard-stats .credit   { background: var(--favorite-start); color: var(--primary-foreground); }
+.dashboard-stats .points   { background: var(--points-bright); color: var(--primary-foreground); }
+.dashboard-stats .approval { background: var(--approval); }
+
+/* ---- Panel favorit ------------------------------------------------------- */
+.dashboard-layout .favorite-panel { margin-top: 16px; border-color: var(--favorite-end); }
+
+/* ---- Panel News / Survey / Summary / Improvement ------------------------ */
+.dashboard-panels {
+  margin-top: 16px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 16px 20px;
+}
+.dashboard-panels .section-heading { min-height: 44px; font-size: 13px; }
+
+.news-content {
+  margin: 14px 28px;
+  min-height: 125px;
+  padding: 10px;
+  display: flex;
+  gap: 14px;
+  font-size: 10px;
+}
+.news-content img { width: 84px; height: 115px; object-fit: cover; border-radius: 3px; }
+.news-title { display: flex; align-items: center; flex-wrap: wrap; gap: 3px; }
+.news-title > span {
+  padding: 2px;
+  background: var(--study);
+  color: var(--primary-foreground);
+  border-radius: 3px;
+  font-size: 8px;
+}
+
+.survey-content { padding: 20px; text-align: center; font-size: 12px; }
+
+.summary-content { padding: 22px 38px 28px; }
+.summary-table { font-size: 9px; font-weight: 600; }
+.summary-table th, .summary-table td { padding: 7px 9px; }
+.summary-table th:first-child { width: 43%; }
+.summary-table .summary-finished,
+.summary-table .summary-total td { background: var(--summary-green); color: var(--foreground); }
+.summary-table .summary-unfinished { background: var(--summary-red); color: var(--foreground); }
+.summary-content .table-wrap .portal-table { min-width: 0; }
+
+.improvement-content { padding: 16px 10px; }
+
+/* ---- Mobile -------------------------------------------------------------- */
+@media (max-width: 767px) {
+  .dashboard-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .dashboard-stats > .stat-card:nth-child(n) { grid-column: span 1; }
+  .dashboard-stats .stat-card { min-height: 100px; padding: 12px; }
+  .stat-card { min-width: 0; }
+  .compact-stat { flex-wrap: wrap; }
+  .compact-stat strong { font-size: 14px; }
+  .dashboard-stats .tinted p { font-size: 12px; }
+
+  .dashboard-panels { grid-template-columns: minmax(0, 1fr); }
+  .news-content { margin: 10px; padding: 0; }
+  .news-content img { width: 64px; height: 94px; }
+  .summary-content { padding: 16px 10px; }
+  .summary-table { font-size: 8px; }
+  .summary-table td, .summary-table th { padding: 6px 4px; }
+}

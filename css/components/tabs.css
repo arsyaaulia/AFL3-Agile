@@ -1,0 +1,29 @@
+/* ==========================================================================
+   tabs.css — tab navigasi My Academic
+   ========================================================================== */
+
+.academic-tabs {
+  display: flex;
+  gap: 0;
+  margin: 0 22px;
+  padding: 10px 0 0;
+  overflow-x: auto;
+  border-bottom: 1px solid var(--border);
+}
+
+.academic-tab {
+  padding: 8px 10px;
+  white-space: nowrap;
+  text-decoration: none;
+  color: var(--primary);
+  font-size: 12px;
+}
+.academic-tab.active {
+  border-bottom: 2px solid var(--card);
+  color: var(--foreground);
+  font-weight: 500;
+}
+
+@media (max-width: 767px) {
+  .academic-tabs { margin: 0 12px; }
+}

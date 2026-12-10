@@ -1,0 +1,134 @@
+/* ==========================================================================
+   layout.css — kerangka halaman: rail kiri, topbar, konten, heading halaman
+   ========================================================================== */
+
+/* ---- Rail kiri (tombol Main Menu) --------------------------------------- */
+.portal-sidebar {
+  position: fixed;
+  inset: 188px auto auto 0;
+  width: 44px;
+  height: 52px;
+  z-index: 40;
+  display: flex;
+  flex-direction: column;
+  background: var(--panel-blue);
+  color: var(--sidebar-foreground);
+  border-radius: 0 6px 6px 0;
+}
+
+/* ---- Topbar -------------------------------------------------------------- */
+.portal-topbar {
+  height: 100px;
+  padding: 0 5.6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  background: var(--card);
+  border-bottom: 1px solid var(--border);
+  box-shadow: var(--shadow-card);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  color: var(--logo);
+  line-height: 1.25;
+}
+.brand-mark { display: none; }
+.brand-copy { text-align: center; }
+.brand-copy strong {
+  font-size: 17px;
+  text-decoration: underline;
+  text-underline-offset: 6px;
+  margin-bottom: 9px;
+}
+.brand-copy > span { font-size: 16px; font-weight: 700; }
+
+.topbar-search {
+  width: 180px;
+  height: 24px;
+  padding: 0 6px;
+  background: var(--card);
+}
+
+.profile-placeholder {
+  width: 40px;
+  height: 40px;
+  border-radius: 4px;
+  background: var(--profile);
+}
+.profile-copy > div:first-child { font-size: 13px; }
+.profile-copy > div:last-child { color: var(--foreground); font-size: 11px; }
+
+/* ---- Tab bantuan di kanan ------------------------------------------------ */
+.help-tab {
+  position: fixed;
+  top: 118px;
+  right: 0;
+  width: 42px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  color: var(--primary-foreground);
+  background: var(--panel-blue);
+  border-radius: 5px 0 0 5px;
+}
+
+/* ---- Area konten --------------------------------------------------------- */
+.portal-content {
+  max-width: none;
+  margin: auto;
+  padding: 38px 5.6% 28px;
+}
+
+/* ---- Baris heading halaman (breadcrumb + tombol favorit) ---------------- */
+.page-heading-row {
+  display: flex;
+  align-items: stretch;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+.page-breadcrumb {
+  flex: 1 1 0%;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  font-size: 14px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  box-shadow: var(--shadow-card);
+}
+.page-breadcrumb strong { color: var(--primary); }
+
+.page-favorite-control {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 6px 10px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  box-shadow: var(--shadow-card);
+}
+.favorite-label { font-size: 11px; }
+
+/* ---- Mobile -------------------------------------------------------------- */
+@media (max-width: 767px) {
+  .portal-topbar { height: 76px; padding: 0 15px; gap: 12px; }
+  .brand-copy { font-size: 9px; }
+  .brand-copy strong { font-size: 12px; margin-bottom: 5px; }
+  .brand-copy > span { font-size: 10px; }
+  .topbar-search, .profile-copy, .topbar-tools { display: none; }
+  .help-tab { display: none; }
+
+  .portal-content { padding: 24px 12px 40px 56px; }
+  .portal-content > div:first-child { align-items: flex-start; flex-wrap: wrap; }
+
+  .page-heading-row { flex-wrap: wrap; }
+  .page-breadcrumb { flex-basis: 100%; font-size: 12px; }
+  .page-favorite-control { width: 100%; justify-content: space-between; }
+}

@@ -1,0 +1,70 @@
+/* ==========================================================================
+   buttons.css — tombol rail, tombol favorit, tombol ikon, tombol notifikasi
+   ========================================================================== */
+
+/* Tombol di rail kiri */
+.rail-button {
+  width: 44px;
+  min-height: 52px;
+  padding: 0;
+  border-radius: 0;
+  color: var(--primary-foreground);
+}
+.rail-button:first-child { border-bottom: 1px solid var(--primary-foreground); }
+.rail-button:hover { background: var(--primary); color: var(--primary-foreground); }
+.rail-button svg { width: 28px; height: 28px; }
+.rail-button:last-child svg { width: 36px; height: 36px; }
+
+/* Tombol bintang di heading halaman */
+.favorite-button {
+  width: 44px;
+  height: 44px;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0;
+  color: var(--gold);
+  background: var(--card);
+  border: 1px solid var(--gold-fill);
+  border-radius: 4px;
+}
+.favorite-button svg { width: 32px; height: 32px; }
+.favorite-button.saved { background: var(--gold-soft); }
+.favorite-button.saved svg { fill: currentColor; }
+
+/* Tombol ikon di dialog favorit */
+.icon-btn {
+  width: 44px;
+  height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: none;
+  border: 0;
+  cursor: pointer;
+  color: #d4a017;
+}
+.icon-btn.filled svg { fill: currentColor; }
+
+/* Tombol close (X) pada dialog & notifikasi */
+.x-close {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  padding: 6px;
+  background: none;
+  border: 0;
+  cursor: pointer;
+  color: #64748b;
+}
+
+/* Tombol teks kecil di notifikasi & footer */
+.n-btn {
+  padding: 6px 8px;
+  background: none;
+  border: 0;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+  color: #1d4ed8;
+}
+.n-btn.primary { background: #1d4ed8; color: #fff; border-radius: 6px; }
