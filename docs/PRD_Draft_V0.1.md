@@ -43,7 +43,7 @@ Untuk mempermudah pencarian informasi dalam platform CEdX Ciputra.
 ---
 
 ## Milestones
-* **Roadmap Link:** -
+* [**Roadmap Link:**](https://student-team-k075u5bc.atlassian.net/jira/software/projects/AK/summary?atlOrigin=eyJpIjoiZWViMjhmNGE2OWE4NDU1OGFiMDc0ZWY4ZmZjMzk3MTMiLCJwIjoiaiJ9) -
 
 ---
 
