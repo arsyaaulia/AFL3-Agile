@@ -18,4 +18,4 @@ Proyek ini merupakan aplikasi web *front-end* statis (HTML, CSS, JavaScript) yan
 1. **Clone repositori ini** ke komputer lokal dengan menjalankan perintah `git clone [https://github.com/arsyaaulia/AFL3-Agile.git](https://github.com/arsyaaulia/AFL3-Agile.git)` lalu masuk ke folder `AFL3-Agile`.
 2. **Buka folder proyek** tersebut menggunakan aplikasi **Visual Studio Code**.
 3. **Install ekstensi Live Server:** Buka menu **Extensions** di VS Code (`Ctrl + Shift + X` di Windows/Linux atau `Cmd + Shift + X` di macOS), cari ekstensi bernama **Live Server** (oleh *Ritwick Dey*), lalu klik **Install**.
-4. **Jalankan proyek:** Buka file utama proyek (`index.html` atau `login.html`), lalu klik tombol **Go Live** pada bilah status di pojok kanan bawah jendela VS Code hingga proyek terbuka di browser (`[http://127.0.0.1:5500/](http://127.0.0.1:5500/)`).
+4. **Jalankan proyek:** Buka file utama proyek (`index.html`), lalu klik tombol **Go Live** pada bilah status di pojok kanan bawah jendela VS Code hingga proyek terbuka di browser (`[http://127.0.0.1:5500/](http://127.0.0.1:5500/)`).
