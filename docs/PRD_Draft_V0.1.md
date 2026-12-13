@@ -4,7 +4,7 @@
 * **Product Owner:** Arnold Nasir
 * **Target Date:** 17 May 2027
 * **Document Status:** DRAFT V0.1
-* **Team Members:** Arsya Amira Keihan Muzaki
+* **Team Members:** Arsya Aulia Amira & Keihan Pradika Muzaki
 * **Quick Links:**
   * Evidence Memo: https://github.com/arsyaaulia/AFL3-Agile.git
   * Designs: [Figma](https://www.figma.com/design/iCGWz6WWmWHJOlNQ4Rhwlk/Agile-AFL3?node-id=0-1&t=IIM73Ewgc2Fj8xpe-1)
