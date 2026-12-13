@@ -6,7 +6,7 @@
 * **Document Status:** V1.0
 * **Team Members:** Arsya Aulia Amira & Keihan Pradika Muzaki
 * **Quick Links:**
-  * Evidence Memo: https://github.com/arsyaaulia/AFL3-Agile.git
+  * Repository: https://github.com/arsyaaulia/AFL3-Agile.git
   * Designs: [Figma](https://www.figma.com/design/iCGWz6WWmWHJOlNQ4Rhwlk/Agile-AFL3?node-id=0-1&t=IIM73Ewgc2Fj8xpe-1)
   * Loom Demo: -
   * Work Tracker: https://student-team-k075u5bc.atlassian.net/jira/software/projects/AK/boards/2/backlog?atlOrigin=eyJpIjoiNzU1OGUzNWFmMDA4NGExYjhkMDczMDViZmFiZjQ4NjAiLCJwIjoiaiJ9
